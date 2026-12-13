@@ -7,6 +7,11 @@ bookmarks, a drill-through page and row-level security.
 > **Status:** data preparation, Power Query code, DAX and the verified numbers are in this repo. The report file (`.pbix`) and
 > screenshots are added in `report/` and `docs/screenshots/` by the author after building it in Power BI Desktop (see the step-by-step guide).
 
+## Planned page 1 layout (mock-up, not a screenshot)
+![Layout mock-up](docs/dashboard_layout_mockup.png)
+
+This picture is a drawn layout preview with the verified numbers. Real Power BI screenshots go in `docs/screenshots/` after the report is built.
+
 ## Data
 | Table | Rows | Columns |
 |---|---|---|
