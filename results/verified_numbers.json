@@ -1,0 +1,171 @@
+{
+  "rows": {
+    "flights": 200,
+    "passengers": 100,
+    "tickets": 50
+  },
+  "cleaning": {
+    "duplicate_rows": 0,
+    "null_cells": 0,
+    "flightnumbers_used_by_more_than_one_flight": 30,
+    "distinct_flightnumbers_repeated": 14
+  },
+  "status": {
+    "On-Time": 82,
+    "Cancelled": 60,
+    "Delayed": 58
+  },
+  "category": {
+    "to be improved": 118,
+    "best": 82
+  },
+  "sample_flightno": [
+    [
+      "FL1102",
+      "1102"
+    ],
+    [
+      "FL1435",
+      "1435"
+    ],
+    [
+      "FL1860",
+      "1860"
+    ]
+  ],
+  "merged_rows": 100,
+  "merged_key_unique": true,
+  "merged_key_sample": [
+    "38A-1",
+    "24D-2",
+    "30B-3"
+  ],
+  "total_flights": 200,
+  "total_passengers": 100,
+  "total_tickets": 50,
+  "best_flights": 82,
+  "fl5011_passengers": 0,
+  "fl5011_exists": false,
+  "example_flightnumber_passengers": {
+    "FL1955": 3,
+    "FL1205": 3,
+    "FL1064": 2
+  },
+  "by_airline": {
+    "Airline A": {
+      "flights": 48,
+      "best": 15,
+      "passengers": 30,
+      "tickets": 11
+    },
+    "Airline B": {
+      "flights": 41,
+      "best": 22,
+      "passengers": 20,
+      "tickets": 12
+    },
+    "Airline C": {
+      "flights": 49,
+      "best": 19,
+      "passengers": 22,
+      "tickets": 13
+    },
+    "Airline D": {
+      "flights": 62,
+      "best": 26,
+      "passengers": 28,
+      "tickets": 14
+    }
+  },
+  "tickets_by_status": {
+    "Cancelled": 19,
+    "Confirmed": 17,
+    "Pending": 14
+  },
+  "flights_by_destination": {
+    "Houston": 43,
+    "Phoenix": 42,
+    "Los Angeles": 42,
+    "New York": 40,
+    "Chicago": 33
+  },
+  "passengers_by_destination": {
+    "Phoenix": 30,
+    "Houston": 21,
+    "Chicago": 20,
+    "New York": 18,
+    "Los Angeles": 11
+  },
+  "flights_airline_destination": {
+    "Airline A": {
+      "Houston": 14,
+      "Phoenix": 10,
+      "New York": 9,
+      "Chicago": 8,
+      "Los Angeles": 7
+    },
+    "Airline B": {
+      "Phoenix": 11,
+      "New York": 10,
+      "Los Angeles": 9,
+      "Houston": 6,
+      "Chicago": 5
+    },
+    "Airline C": {
+      "Houston": 14,
+      "New York": 13,
+      "Los Angeles": 10,
+      "Phoenix": 7,
+      "Chicago": 5
+    },
+    "Airline D": {
+      "Los Angeles": 16,
+      "Chicago": 15,
+      "Phoenix": 14,
+      "Houston": 9,
+      "New York": 8
+    }
+  },
+  "status_by_airline": {
+    "Airline A": {
+      "Cancelled": 18,
+      "Delayed": 15,
+      "On-Time": 15
+    },
+    "Airline B": {
+      "Cancelled": 9,
+      "Delayed": 10,
+      "On-Time": 22
+    },
+    "Airline C": {
+      "Cancelled": 15,
+      "Delayed": 15,
+      "On-Time": 19
+    },
+    "Airline D": {
+      "Cancelled": 18,
+      "Delayed": 18,
+      "On-Time": 26
+    }
+  },
+  "cancel_rate_by_airline_pct": {
+    "Airline A": 37.5,
+    "Airline B": 22.0,
+    "Airline C": 30.6,
+    "Airline D": 29.0
+  },
+  "flights_without_passenger_record": 117,
+  "flights_without_ticket_record": 158,
+  "passengers_on_cancelled_flights": 23,
+  "confirmed_tickets_on_cancelled_flights": 5,
+  "passenger_status_split": {
+    "On-Time": 42,
+    "Delayed": 35,
+    "Cancelled": 23
+  },
+  "rls_airline_a": {
+    "flights": 48,
+    "passengers": 30,
+    "tickets": 11
+  }
+}

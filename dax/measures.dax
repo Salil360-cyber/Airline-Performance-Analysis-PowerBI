@@ -1,0 +1,31 @@
+-- DAX for the Airline report. Paste each block in: Modeling -> New measure (or New table for the last one).
+-- Table names: Flights, Passengers, Tickets. Column names as in the Power Query code.
+-- Not run inside Power BI here. The expected result of each measure (from pandas) is in the comment above it.
+
+-- 1) Basic counts (all data): 200 / 100 / 50
+Total Flights     = COUNTROWS ( Flights )
+Total Passengers  = COUNTROWS ( Passengers )
+Total Tickets     = COUNTROWS ( Tickets )          -- Task 6b: expected 50
+
+-- 2) Task 6a: passengers on one flight number. Flight FL5011 does NOT exist in the data, so this is blank / 0 (see README).
+--    Passengers are linked to flights through FlightID. Tickets have no PassengerID, so "passengers who booked on a flight"
+--    is read as the passengers listed on that flight.
+Passengers FL5011 =
+VAR n =
+    CALCULATE ( COUNTROWS ( Passengers ), Flights[FlightNumber] = "FL5011" )
+RETURN
+    COALESCE ( n, 0 )                               -- expected 0
+
+-- Same formula for a flight that exists. FL1955 and FL1205 have 3 passengers each.
+Passengers FL1955 =
+COALESCE ( CALCULATE ( COUNTROWS ( Passengers ), Flights[FlightNumber] = "FL1955" ), 0 )    -- expected 3
+
+-- 3) Handy measures for the visuals
+Best Flights      = CALCULATE ( [Total Flights], Flights[Flight_Category] = "best" )        -- expected 82
+On-Time %         = DIVIDE ( [Best Flights], [Total Flights] )                              -- expected 41.0%
+Cancelled Flights = CALCULATE ( [Total Flights], Flights[Status] = "Cancelled" )            -- expected 60
+Confirmed Tickets = CALCULATE ( [Total Tickets], Tickets[BookingStatus] = "Confirmed" )     -- expected 17
+
+-- 4) Task 6c: filtered table with only the best flights (Modeling -> New table). Expected 82 rows.
+Best Flights Table =
+FILTER ( Flights, Flights[Flight_Category] = "best" )
