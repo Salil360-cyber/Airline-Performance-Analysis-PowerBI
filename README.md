@@ -7,6 +7,8 @@ bookmarks, a drill-through page and row-level security.
 > **Status:** data preparation, Power Query code, DAX and the verified numbers are in this repo. The report file (`.pbix`) and
 > screenshots are added in `report/` and `docs/screenshots/` by the author after building it in Power BI Desktop (see the step-by-step guide).
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## Planned page 1 layout (mock-up, not a screenshot)
 ![Layout mock-up](docs/dashboard_layout_mockup.png)
 
