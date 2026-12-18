@@ -1,8 +1,8 @@
 # Airline Performance Analysis (Power BI)
 
 Power BI report on airline operations: flights, passengers and ticket bookings. 200 flights, 100 passengers and 50 tickets are
-cleaned in Power Query, modelled with relationships, analysed with DAX and shown in a 4-page interactive report with slicers,
-bookmarks, a drill-through page and row-level security.
+cleaned in Power Query, modelled with relationships and analysed with DAX. The report is planned as 4 interactive pages with slicers,
+bookmarks, a drill-through page and row-level security (the `.pbix` is not built yet, see Status).
 
 > **Status:** data preparation, Power Query code, DAX and the verified numbers are in this repo. The report file (`.pbix`) and
 > screenshots are added in `report/` and `docs/screenshots/` by the author after building it in Power BI Desktop (see the step-by-step guide).
